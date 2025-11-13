@@ -52,3 +52,14 @@
 ### 10. Install Remmina RDP Client (Snap Version)
 ```bash
 sudo snap install remmina
+
+### 11. Open Remmina and Create Connection
+- Protocol: **RDP**
+- Server: **Your EC2 Public IPv4**
+- Username: **Administrator**
+- Password: **Decrypted password**
+
+### 12. Connect to Windows Server
+- Click **Connect**
+- Accept the certificate
+- Windows Server desktop will load successfully
