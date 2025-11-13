@@ -51,7 +51,7 @@
 
 ### 10. Install Remmina RDP Client (Snap Version)
 
-sudo snap install remmina
+      sudo snap install remmina
 
 ### 11. Open Remmina and Create Connection
 - Protocol: **RDP**
