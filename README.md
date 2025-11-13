@@ -50,7 +50,7 @@
 - Open Ubuntu running in Oracle VirtualBox.
 
 ### 10. Install Remmina RDP Client (Snap Version)
-```bash
+
 sudo snap install remmina
 
 ### 11. Open Remmina and Create Connection
